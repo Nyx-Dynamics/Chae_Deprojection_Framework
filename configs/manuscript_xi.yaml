@@ -1,0 +1,39 @@
+# Manuscript ξ values (nm) - Chae Calibration
+# ============================================
+
+# Phase-specific correlation lengths from manuscript
+phase_xi_map:
+  none: 0.790        # Anchor (healthy baseline)
+  art_controlled: 0.790  # Anchor
+  chronic: 0.790     # Anchor (manuscript value)
+  acute: 0.425       # Anomaly (manuscript value)
+
+# Derived ratios
+xi_ratio: 1.859      # 0.790 / 0.425
+
+# Published results to validate against
+expected:
+  xi_ratio: 1.86
+  beta_xi: 2.33
+  beta_xi_ci: [1.44, 3.22]
+  P_acute_protected: 0.999
+
+# SSE gamma values from phase sweep (pre-calibration)
+sse_gamma:
+  none:
+    mean: 1.300
+    sd: 0.136
+  art_controlled:
+    mean: 1.308
+    sd: 0.133
+  chronic:
+    mean: 1.307
+    sd: 0.132
+  acute:
+    mean: 1.244
+    sd: 0.130
+
+  # Pooled anchor
+  anchor_pooled:
+    mean: 1.305
+    sd: 0.077
