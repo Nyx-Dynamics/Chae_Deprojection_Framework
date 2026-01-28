@@ -429,12 +429,13 @@ class ChaeCausalFramework:
                 'ou_correlation_time': 1 / params['ou_theta'],
             }
         
-        # Chae comparison
-        p_acute_lower = np.mean(
-            self.rng.choice(results['acute']['gamma_mean'] + self.rng.normal(0, results['acute']['gamma_std'], 1000)) <
-            self.rng.choice(results['anchor']['gamma_mean'] + self.rng.normal(0, results['anchor']['gamma_std'], 1000))
-            for _ in range(1000)
-        ) if results else 0.5
+        # Chae comparison - bootstrap P(acute < anchor)
+        if results:
+            acute_samples = results['acute']['gamma_mean'] + self.rng.normal(0, results['acute']['gamma_std'], 1000)
+            anchor_samples = results['anchor']['gamma_mean'] + self.rng.normal(0, results['anchor']['gamma_std'], 1000)
+            p_acute_lower = np.mean(acute_samples < anchor_samples)
+        else:
+            p_acute_lower = 0.5
         
         ou_results = {
             'phase_results': results,
