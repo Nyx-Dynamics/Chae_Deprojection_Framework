@@ -1,0 +1,550 @@
+{
+  "timestamp": "2026-01-08T03:09:55.100449",
+  "model_parameters": {
+    "literature_params": {
+      "employers_using_ats": 0.99,
+      "employers_using_ai_screening": 0.75,
+      "tenant_screening_market_size_b": 4.6,
+      "background_check_error_rate": 0.25,
+      "ai_screening_rejection_rate_disabled": 0.85,
+      "ai_screening_rejection_rate_gaps": 0.78,
+      "ai_screening_rejection_rate_age": 0.72,
+      "tenant_screening_denial_rate": 0.4,
+      "eviction_record_penalty_years": 7,
+      "credit_check_denial_threshold": 620,
+      "credit_error_rate": 0.25,
+      "credit_dispute_success_rate": 0.3,
+      "credit_dispute_time_days": 45,
+      "fcra_violation_awareness": 0.15,
+      "title_vii_filing_rate": 0.02,
+      "eeoc_resolution_rate": 0.18,
+      "legal_representation_rate": 0.08,
+      "cra_sharing_rate": 0.9,
+      "employer_data_retention_years": 7,
+      "background_check_lookback_years": 10,
+      "data_broker_records_per_person": 1500,
+      "disability_employment_gap": 0.37,
+      "ssa_initial_denial_rate": 0.65,
+      "ssa_appeal_success_rate": 0.45,
+      "gilead_employment_docs": 1299,
+      "medical_history_docs": 107,
+      "ssa_disability_docs": 5,
+      "credit_report_docs": 10,
+      "legal_docs": 170,
+      "tax_return_docs": 1159,
+      "baseline_opportunity_access": 1.0,
+      "post_integration_opportunity_access": 0.15
+    }
+  },
+  "cascade_results": [
+    {
+      "scenario": "Current Policy",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 98998,
+        "data_access": 794,
+        "error_detection": 196,
+        "correction_request": 9,
+        "correction_processing": 3,
+        "legal_knowledge": 0,
+        "legal_challenge": 0,
+        "sustained_protection": 0
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.2,
+        "policy": 1.5499999999999998,
+        "stigma": 0.4,
+        "infrastructure": 1.45,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.01,
+        "data_access": 0.2,
+        "error_detection": 0.04999999999999996,
+        "correction_request": 0.24999999999999994,
+        "correction_processing": 0.01,
+        "legal_knowledge": 0.01,
+        "legal_challenge": 0.01,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 2.4999999999999974e-13,
+      "reintegration_survival_probability": 0.07775999999999998,
+      "theoretical_full_opportunity": 1.9439999999999975e-14,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.597701149425288,
+        "policy": 35.63218390804598,
+        "stigma": 9.195402298850576,
+        "infrastructure": 33.333333333333336,
+        "research_exclusion": 5.74712643678161,
+        "machine_learning": 11.49425287356322
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.597701149425288,
+        "institutional": 95.40229885057471
+      }
+    },
+    {
+      "scenario": "Algorithmic Accountability Only",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 99029,
+        "data_access": 716,
+        "error_detection": 248,
+        "correction_request": 4,
+        "correction_processing": 3,
+        "legal_knowledge": 0,
+        "legal_challenge": 0,
+        "sustained_protection": 0
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.2,
+        "policy": 0.62,
+        "stigma": 0.4,
+        "infrastructure": 1.45,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.01,
+        "data_access": 0.2599999999999999,
+        "error_detection": 0.04999999999999996,
+        "correction_request": 0.3399999999999999,
+        "correction_processing": 0.01,
+        "legal_knowledge": 0.01,
+        "legal_challenge": 0.01,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 4.4199999999999943e-13,
+      "reintegration_survival_probability": 0.07775999999999998,
+      "theoretical_full_opportunity": 3.436991999999995e-14,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 5.847953216374269,
+        "policy": 18.128654970760234,
+        "stigma": 11.695906432748538,
+        "infrastructure": 42.39766081871345,
+        "research_exclusion": 7.309941520467836,
+        "machine_learning": 14.619883040935672
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 5.847953216374269,
+        "institutional": 94.15204678362574
+      }
+    },
+    {
+      "scenario": "Accountability + Transparency",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 89200,
+        "data_access": 7943,
+        "error_detection": 2306,
+        "correction_request": 377,
+        "correction_processing": 172,
+        "legal_knowledge": 2,
+        "legal_challenge": 0,
+        "sustained_protection": 0
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.2,
+        "policy": 0.434,
+        "stigma": 0.4,
+        "infrastructure": 1.45,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.10799999999999998,
+        "data_access": 0.2719999999999999,
+        "error_detection": 0.19999999999999996,
+        "correction_request": 0.35799999999999993,
+        "correction_processing": 0.01,
+        "legal_knowledge": 0.01,
+        "legal_challenge": 0.01,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 2.1033215999999983e-11,
+      "reintegration_survival_probability": 0.07775999999999998,
+      "theoretical_full_opportunity": 1.6355428761599984e-12,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 6.184291898577613,
+        "policy": 13.41991341991342,
+        "stigma": 12.368583797155226,
+        "infrastructure": 44.83611626468769,
+        "research_exclusion": 7.730364873222016,
+        "machine_learning": 15.460729746444033
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 6.184291898577613,
+        "institutional": 93.81570810142239
+      }
+    },
+    {
+      "scenario": "Data Rights Package",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 75240,
+        "data_access": 13710,
+        "error_detection": 6395,
+        "correction_request": 2339,
+        "correction_processing": 2109,
+        "legal_knowledge": 205,
+        "legal_challenge": 2,
+        "sustained_protection": 0
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.08000000000000002,
+        "policy": 0.434,
+        "stigma": 0.4,
+        "infrastructure": 0.435,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.248,
+        "data_access": 0.4469999999999999,
+        "error_detection": 0.42500000000000004,
+        "correction_request": 0.49799999999999994,
+        "correction_processing": 0.08499999999999999,
+        "legal_knowledge": 0.01,
+        "legal_challenge": 0.01,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 1.994327153999999e-09,
+      "reintegration_survival_probability": 0.3276800000000001,
+      "theoretical_full_opportunity": 6.535011218227198e-10,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 3.8113387327298716,
+        "policy": 20.67651262505955,
+        "stigma": 19.05669366364936,
+        "infrastructure": 20.724154359218673,
+        "research_exclusion": 11.910433539780847,
+        "machine_learning": 23.820867079561694
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 3.8113387327298716,
+        "institutional": 96.18866126727012
+      }
+    },
+    {
+      "scenario": "Full Consumer Protection",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 75244,
+        "data_access": 13097,
+        "error_detection": 6623,
+        "correction_request": 2251,
+        "correction_processing": 2554,
+        "legal_knowledge": 228,
+        "legal_challenge": 3,
+        "sustained_protection": 0
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.08000000000000002,
+        "policy": 0.434,
+        "stigma": 0.2,
+        "infrastructure": 0.435,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.248,
+        "data_access": 0.4719999999999999,
+        "error_detection": 0.42500000000000004,
+        "correction_request": 0.5479999999999998,
+        "correction_processing": 0.08499999999999999,
+        "legal_knowledge": 0.01,
+        "legal_challenge": 0.01,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 2.317299103999999e-09,
+      "reintegration_survival_probability": 0.3276800000000001,
+      "theoretical_full_opportunity": 7.593325703987198e-10,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.212743549236441,
+        "policy": 22.854133754607687,
+        "stigma": 10.531858873091101,
+        "infrastructure": 22.906793048973142,
+        "research_exclusion": 13.164823591363875,
+        "machine_learning": 26.32964718272775
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.212743549236441,
+        "institutional": 95.78725645076356
+      }
+    },
+    {
+      "scenario": "Full Protection + Legal Aid",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 75204,
+        "data_access": 13071,
+        "error_detection": 6651,
+        "correction_request": 2315,
+        "correction_processing": 2508,
+        "legal_knowledge": 207,
+        "legal_challenge": 34,
+        "sustained_protection": 10
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.08000000000000002,
+        "policy": 0.434,
+        "stigma": 0.2,
+        "infrastructure": 0.435,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.5
+      },
+      "step_probabilities": {
+        "awareness": 0.248,
+        "data_access": 0.4719999999999999,
+        "error_detection": 0.42500000000000004,
+        "correction_request": 0.5479999999999998,
+        "correction_processing": 0.08499999999999999,
+        "legal_knowledge": 0.191,
+        "legal_challenge": 0.162,
+        "sustained_protection": 0.01
+      },
+      "theoretical_cascade_probability": 7.170186887596797e-07,
+      "reintegration_survival_probability": 0.3276800000000001,
+      "theoretical_full_opportunity": 2.349526839327719e-07,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.212743549236441,
+        "policy": 22.854133754607687,
+        "stigma": 10.531858873091101,
+        "infrastructure": 22.906793048973142,
+        "research_exclusion": 13.164823591363875,
+        "machine_learning": 26.32964718272775
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 4.212743549236441,
+        "institutional": 95.78725645076356
+      }
+    },
+    {
+      "scenario": "Full Protection + Debiasing",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 0,
+      "completed_cascade": 0,
+      "reintegration_disrupted": 0,
+      "step_failure_counts": {
+        "awareness": 67181,
+        "data_access": 17291,
+        "error_detection": 8915,
+        "correction_request": 2989,
+        "correction_processing": 2877,
+        "legal_knowledge": 596,
+        "legal_challenge": 126,
+        "sustained_protection": 25
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.08000000000000002,
+        "policy": 0.434,
+        "stigma": 0.2,
+        "infrastructure": 0.435,
+        "research_exclusion": 0.25,
+        "machine_learning": 0.1
+      },
+      "step_probabilities": {
+        "awareness": 0.32799999999999996,
+        "data_access": 0.4719999999999999,
+        "error_detection": 0.42500000000000004,
+        "correction_request": 0.5479999999999998,
+        "correction_processing": 0.205,
+        "legal_knowledge": 0.191,
+        "legal_challenge": 0.162,
+        "sustained_protection": 0.020000000000000004
+      },
+      "theoretical_cascade_probability": 4.574225486926079e-06,
+      "reintegration_survival_probability": 0.5277319168,
+      "theoretical_full_opportunity": 2.4139647840909127e-06,
+      "observed_full_opportunity_rate": 0.0,
+      "observed_cascade_completion_rate": 0.0,
+      "full_opportunity_95ci": [
+        0,
+        0.0
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 5.336891260840561,
+        "policy": 28.952635090060035,
+        "stigma": 13.342228152101402,
+        "infrastructure": 29.01934623082055,
+        "research_exclusion": 16.67778519012675,
+        "machine_learning": 6.671114076050701
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 5.336891260840561,
+        "institutional": 94.66310873915944
+      }
+    },
+    {
+      "scenario": "Theoretical Maximum",
+      "n_individuals": 100000,
+      "years": 5,
+      "achieved_full_opportunity": 1,
+      "completed_cascade": 2,
+      "reintegration_disrupted": 1,
+      "step_failure_counts": {
+        "awareness": 67211,
+        "data_access": 17426,
+        "error_detection": 7790,
+        "correction_request": 3404,
+        "correction_processing": 3362,
+        "legal_knowledge": 535,
+        "legal_challenge": 222,
+        "sustained_protection": 48
+      },
+      "barrier_attribution_totals": {
+        "data_integration": 0.0,
+        "data_accuracy": 0.08000000000000002,
+        "policy": 0.434,
+        "stigma": 0.2,
+        "infrastructure": 0.435,
+        "research_exclusion": 0.075,
+        "machine_learning": 0.1
+      },
+      "step_probabilities": {
+        "awareness": 0.32799999999999996,
+        "data_access": 0.4719999999999999,
+        "error_detection": 0.495,
+        "correction_request": 0.5479999999999998,
+        "correction_processing": 0.205,
+        "legal_knowledge": 0.29600000000000004,
+        "legal_challenge": 0.162,
+        "sustained_protection": 0.020000000000000004
+      },
+      "theoretical_cascade_probability": 8.25642769749811e-06,
+      "reintegration_survival_probability": 0.5277319168,
+      "theoretical_full_opportunity": 4.357180414721288e-06,
+      "observed_full_opportunity_rate": 1e-05,
+      "observed_cascade_completion_rate": 2e-05,
+      "full_opportunity_95ci": [
+        0,
+        2.9599901999754997e-05
+      ],
+      "barrier_decomposition_pct": {
+        "data_integration": 0.0,
+        "data_accuracy": 6.042296072507554,
+        "policy": 32.779456193353475,
+        "stigma": 15.105740181268882,
+        "infrastructure": 32.854984894259815,
+        "research_exclusion": 5.66465256797583,
+        "machine_learning": 7.552870090634441
+      },
+      "three_layer_decomposition": {
+        "data_integration": 0.0,
+        "data_accuracy": 6.042296072507554,
+        "institutional": 93.95770392749245
+      }
+    }
+  ],
+  "reference_comparison": {
+    "population": "Reference (Normal Profile)",
+    "cascade_steps": {
+      "awareness": 0.7,
+      "data_access": 0.85,
+      "error_detection": 0.8,
+      "correction_request": 0.9,
+      "correction_processing": 0.75,
+      "legal_knowledge": 0.6,
+      "legal_challenge": 0.5,
+      "sustained_protection": 0.85
+    },
+    "cascade_completion": 0.0819315,
+    "stability_factor": 0.95,
+    "p_opportunity_100": 0.077834925
+  },
+  "disparity_fold": Infinity,
+  "stochastic_avoidance": {
+    "median_years_to_failure": 0.0,
+    "mean_years_to_failure": 0.8027,
+    "std_years": 1.2001552857859688,
+    "p10_years": 0.0,
+    "p25_years": 0.0,
+    "p75_years": 1.0,
+    "p90_years": 2.0,
+    "probability_failure_5_years": 0.9926,
+    "probability_failure_10_years": 0.9998,
+    "probability_no_failure": 0.0
+  }
+}
