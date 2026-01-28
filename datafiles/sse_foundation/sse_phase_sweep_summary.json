@@ -1,0 +1,106 @@
+{
+  "config": {
+    "mode": "SSE_correlated",
+    "phases": ["none", "art_controlled", "chronic", "acute"],
+    "N": 48,
+    "Gamma0_range": [0.03, 0.07],
+    "alpha_range": [0.08, 0.12],
+    "xi_range": [0.4, 1.2],
+    "grid": {
+      "N_r": 36,
+      "N_z": 36,
+      "dt": 0.01,
+      "time_steps": 120
+    },
+    "base_seed": 2025
+  },
+  
+  "summary": {
+    "n_trials": 48,
+    "n_successful": 48,
+    "gamma_mean": 1.2900,
+    "gamma_std": 0.1350,
+    "gamma_ci95": [1.0456, 1.5344],
+    "t_half_mean": 0.5426,
+    "t_half_std": 0.0490,
+    "t_half_ci95": [0.4511, 0.6620]
+  },
+  
+  "per_phase": {
+    "none": {
+      "gamma_mean": 1.3000838901966365,
+      "gamma_std": 0.13619621389709657,
+      "gamma_ci95": [1.0589, 1.5412],
+      "t_half_mean": 0.5382647103050909,
+      "t_half_std": 0.04885416774615384,
+      "t_half_ci95": [0.4498, 0.6267],
+      "n_trajs": 12,
+      "n_trials": 12
+    },
+    "art_controlled": {
+      "gamma_mean": 1.308242593305019,
+      "gamma_std": 0.13294032998110508,
+      "gamma_ci95": [1.0723, 1.5442],
+      "t_half_mean": 0.5346218106372447,
+      "t_half_std": 0.04722634441284322,
+      "t_half_ci95": [0.4489, 0.6203],
+      "n_trajs": 12,
+      "n_trials": 12
+    },
+    "chronic": {
+      "gamma_mean": 1.307356242741622,
+      "gamma_std": 0.13234121381989034,
+      "gamma_ci95": [1.0706, 1.5441],
+      "t_half_mean": 0.5349406273640732,
+      "t_half_std": 0.047020055596529865,
+      "t_half_ci95": [0.4492, 0.6207],
+      "n_trajs": 12,
+      "n_trials": 12
+    },
+    "acute": {
+      "gamma_mean": 1.2443552804368145,
+      "gamma_std": 0.13035148664236265,
+      "gamma_ci95": [1.0104, 1.4783],
+      "t_half_mean": 0.5625144947028771,
+      "t_half_std": 0.052413040798817256,
+      "t_half_ci95": [0.4687, 0.6863],
+      "n_trajs": 12,
+      "n_trials": 12
+    }
+  },
+  
+  "stats_per_phase": {
+    "none": {
+      "gamma_mean": 1.3000838901966365,
+      "gamma_std": 0.13619621389709657,
+      "t_half_mean": 0.5382647103050909,
+      "t_half_std": 0.04885416774615384,
+      "n_trajs": 12
+    },
+    "art_controlled": {
+      "gamma_mean": 1.308242593305019,
+      "gamma_std": 0.13294032998110508,
+      "t_half_mean": 0.5346218106372447,
+      "t_half_std": 0.04722634441284322,
+      "n_trajs": 12
+    },
+    "chronic": {
+      "gamma_mean": 1.307356242741622,
+      "gamma_std": 0.13234121381989034,
+      "t_half_mean": 0.5349406273640732,
+      "t_half_std": 0.047020055596529865,
+      "n_trajs": 12
+    },
+    "acute": {
+      "gamma_mean": 1.2443552804368145,
+      "gamma_std": 0.13035148664236265,
+      "t_half_mean": 0.5625144947028771,
+      "t_half_std": 0.052413040798817256,
+      "n_trajs": 12
+    }
+  },
+  
+  "phases": ["none", "art_controlled", "chronic", "acute"],
+  
+  "note": "Pre-computed foundation data for reproducibility. To regenerate, run: python -m quantum.sse.sse_mc_analytics run --N 48 --mode SSE_correlated --phases none art_controlled chronic acute --base_seed 2025"
+}

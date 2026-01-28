@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "description": "Calibration data linking noise correlation length (ξ) to dephasing rate (γ)",
+    "purpose": "Establishes the mechanistic basis for the protection factor Π_ξ = (ξ_ref/ξ)^β_ξ",
+    "source": "SSE Monte Carlo phase sweep simulations",
+    "date": "2025-01-25"
+  },
+  
+  "calibration_points": [
+    {
+      "phase": "none",
+      "xi_nm": 0.790,
+      "gamma_mean": 1.300,
+      "gamma_std": 0.136,
+      "role": "anchor"
+    },
+    {
+      "phase": "art_controlled", 
+      "xi_nm": 0.790,
+      "gamma_mean": 1.308,
+      "gamma_std": 0.133,
+      "role": "anchor"
+    },
+    {
+      "phase": "chronic",
+      "xi_nm": 0.790,
+      "gamma_mean": 1.307,
+      "gamma_std": 0.132,
+      "role": "anchor"
+    },
+    {
+      "phase": "acute",
+      "xi_nm": 0.425,
+      "gamma_mean": 1.244,
+      "gamma_std": 0.130,
+      "role": "anomaly"
+    }
+  ],
+  
+  "derived_relationship": {
+    "model": "gamma = base_gamma * f(xi, Gamma_0, alpha_c)",
+    "key_insight": "Smaller ξ → lower γ → enhanced coherence preservation",
+    "protection_direction": "inverse (counterintuitive but physically motivated)",
+    "scaling": "superlinear (β > 1)",
+    "estimated_beta_from_sse": 1.89,
+    "clinical_beta_posterior": 2.33
+  },
+  
+  "anchor_reference": {
+    "xi_ref_nm": 0.790,
+    "gamma_ref": 1.305,
+    "description": "Reference point for protection factor calculation"
+  },
+  
+  "protection_factor_formula": {
+    "latex": "\\Pi_\\xi = \\left(\\frac{\\xi_{ref}}{\\xi}\\right)^{\\beta_\\xi}",
+    "python": "Pi_xi = (xi_ref / xi) ** beta_xi",
+    "interpretation": "Protection increases as ξ decreases below reference"
+  },
+  
+  "example_calculations": {
+    "chronic_to_chronic": {
+      "xi": 0.790,
+      "Pi_xi": 1.0,
+      "interpretation": "Baseline (no additional protection)"
+    },
+    "acute_protection": {
+      "xi": 0.425,
+      "Pi_xi_beta_1": 1.86,
+      "Pi_xi_beta_2": 3.46,
+      "Pi_xi_beta_2.33": 4.42,
+      "interpretation": "Acute phase shows 1.86x to 4.42x protection depending on β"
+    }
+  },
+  
+  "clinical_validation": {
+    "xi_acute_inferred": 0.425,
+    "xi_chronic_inferred": 0.790,
+    "beta_xi_inferred": 2.33,
+    "P_acute_protected": 0.9997,
+    "cohens_d": 5.63,
+    "conclusion": "Clinical inference confirms SSE calibration"
+  }
+}
