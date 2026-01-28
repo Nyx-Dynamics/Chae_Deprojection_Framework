@@ -15,6 +15,40 @@ from dataclasses import dataclass, field
 from typing import Dict, Optional
 
 # =============================================================================
+# SSE PHASE SWEEP DATA (From step1_sse_data.py)
+# =============================================================================
+
+# Actual γ (decoherence rate) values from SSE phase sweep simulations
+SSE_PHASE_DATA = {
+    "none": {"gamma": 1.300, "gamma_sd": 0.136, "t_half": 0.538, "n": 12},
+    "art_controlled": {"gamma": 1.308, "gamma_sd": 0.133, "t_half": 0.535, "n": 12},
+    "chronic": {"gamma": 1.307, "gamma_sd": 0.132, "t_half": 0.535, "n": 12},
+    "acute": {"gamma": 1.244, "gamma_sd": 0.130, "t_half": 0.563, "n": 12},
+}
+
+# KEY FINDING:
+# - Anchor (none/ART/chronic): γ ≈ 1.305 (cluster together)
+# - Anomaly (acute): γ = 1.244 (LOWER = more protected)
+# - Direction is CORRECT per noise decorrelation hypothesis
+
+# =============================================================================
+# CHAE ANCHOR IDENTIFICATION (From step2_anchor_id.py)
+# =============================================================================
+
+ANCHOR_PHASES = ['none', 'art_controlled', 'chronic']  # "Newtonian regime"
+ANOMALY_PHASE = 'acute'  # "MOND regime" - the anomaly to test
+
+# Pooled anchor statistics
+ANCHOR_GAMMA = 1.305  # Mean of [1.300, 1.308, 1.307]
+ANCHOR_GAMMA_SD = 0.077  # Pooled SD
+ANOMALY_GAMMA = 1.244
+ANOMALY_GAMMA_SD = 0.130
+
+# Effect sizes
+DELTA_GAMMA = ANCHOR_GAMMA - ANOMALY_GAMMA  # = 0.061
+GAMMA_RATIO = ANCHOR_GAMMA / ANOMALY_GAMMA  # = 1.049 (5% effect)
+
+# =============================================================================
 # SSE DEPHASING CONFIGURATION (Calibrated)
 # =============================================================================
 
@@ -32,6 +66,13 @@ SSE_CONFIG_CALIBRATED = {
         'anchor': 0.797,   # Healthy controls - full anchor
     },
     'calibrate_gamma_to_xi': True,  # Force SSE γ to track ξ
+    # NEW: Calibrated γ values from SSE phase sweep
+    'gamma': {
+        'anchor': ANCHOR_GAMMA,      # 1.305
+        'anchor_sd': ANCHOR_GAMMA_SD,  # 0.077
+        'anomaly': ANOMALY_GAMMA,    # 1.244
+        'anomaly_sd': ANOMALY_GAMMA_SD,  # 0.130
+    },
 }
 
 
